@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cat Api + Flask Backend</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Gatitos para alegrarte el día 🐱</h1>
+    
+    <div class="controls">
+      <button id="btnCat">Mostrar otro gato</button>
+      <button id="btnSave" style="display:none; background: #4caf50;">💖 Guardar en Favoritos</button>
+    </div>
+
+    <div id="catContainer"></div>
+
+    <hr>
+    <h3>Mis Favoritos (Desde mi API Flask)</h3>
+    <div id="favContainer" class="fav-grid"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
